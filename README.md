@@ -28,7 +28,7 @@ Group project for the **Advanced Programming** course at Umm Al-Qura University 
 
 ## How it works
 
-- Each screen is an FXML layout (designed in Scene Builder) with its own controller class.
+- Each screen is an FXML layout in `src/main/resources/com/mycompany/finaladvanpro/` with its own controller class. (The FXML files were rebuilt from the screenshots, because the originals weren't saved with the code.)
 - `App.java` starts the app and switches between screens with `App.setRoot(...)`.
 - Student data is stored in a plain text file, `students.txt`, one student per line: `ID,Name,Grade`.
 - `ViewReportController` reads the file and calculates the statistics.
