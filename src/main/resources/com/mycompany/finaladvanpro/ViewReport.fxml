@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="18.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.finaladvanpro.ViewReportController">
+   <padding><Insets bottom="20.0" left="20.0" right="20.0" top="20.0" /></padding>
+   <Label text="System Performance Report" textFill="#27ae60"><font><Font name="System Bold" size="22.0" /></font></Label>
+   <GridPane alignment="CENTER" hgap="40.0" vgap="20.0">
+      <Label fx:id="lblTotalStudents" prefWidth="220.0" style="-fx-background-color: #ecf0f1; -fx-padding: 10; -fx-background-radius: 6; -fx-font-weight: bold;" text="Total Registered Students: 0" />
+      <Label fx:id="lblAverageGrade" prefWidth="220.0" style="-fx-background-color: #ecf0f1; -fx-padding: 10; -fx-background-radius: 6; -fx-font-weight: bold;" text="Average Grade: 0" GridPane.columnIndex="1" />
+      <Label fx:id="lblHighestGrade" prefWidth="220.0" style="-fx-background-color: #ecf0f1; -fx-padding: 10; -fx-background-radius: 6; -fx-font-weight: bold;" text="Highest Grade: 0" GridPane.rowIndex="1" />
+      <Label fx:id="lblLowestGrade" prefWidth="220.0" style="-fx-background-color: #ecf0f1; -fx-padding: 10; -fx-background-radius: 6; -fx-font-weight: bold;" text="Lowest Grade: 0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+   </GridPane>
+   <Button fx:id="btnBack" onAction="#switchToViewStudents" style="-fx-background-color: #2c3e50; -fx-text-fill: white;" text="← Back to Student List" />
+</VBox>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="12.0" style="-fx-background-color: #2c3e50;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.finaladvanpro.AddGradesController">
+   <Label fx:id="AddGrades" text="Add Grade" textFill="WHITE"><font><Font size="26.0" /></font></Label>
+   <GridPane alignment="CENTER" hgap="12.0" vgap="12.0">
+      <Label text="Enter Student ID:" textFill="#d0d7de" />
+      <TextField fx:id="studentIDField" promptText="Enter ID" GridPane.columnIndex="1" />
+      <Label text="Enter Student Grade:" textFill="#d0d7de" GridPane.rowIndex="1" />
+      <TextField fx:id="gradeField" promptText="Enter Your Grade" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+   </GridPane>
+   <Button onAction="#handleSaveGrade" prefWidth="130.0" text="Save Grade" />
+   <Button onAction="#calculateAverage" prefWidth="130.0" text="Calculate Average" />
+   <Label fx:id="averageLabel" text="Average:" textFill="#d0d7de" />
+   <Button onAction="#switchToDashboard" text="Home" />
+</VBox>

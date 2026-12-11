@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="10.0" style="-fx-background-color: #2c3e50;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.finaladvanpro.SecondaryController">
+   <Label fx:id="Home" text="Academic Management Dashboard" textFill="WHITE"><font><Font name="System Bold" size="20.0" /></font></Label>
+   <Button fx:id="AddSt" onAction="#switchToNewStudent" prefWidth="220.0" style="-fx-background-color: #0d99e6; -fx-text-fill: white; -fx-font-weight: bold;" text="Add New Student" />
+   <Button fx:id="AddGr" onAction="#switchToAddGrades" prefWidth="220.0" style="-fx-background-color: #9b59b6; -fx-text-fill: white; -fx-font-weight: bold;" text="Manage Student Grades" />
+   <Button fx:id="ViewSt" onAction="#switchToViewStudents" prefWidth="220.0" style="-fx-background-color: #f1c40f; -fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="View Students List" />
+   <Button fx:id="ViewRe" onAction="#switchToViewReport" prefWidth="220.0" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold;" text="View Analytics Report" />
+   <Button onAction="#switchToPrimary" prefWidth="110.0" style="-fx-background-color: #e74c3c; -fx-text-fill: white;" text="Logout">
+      <VBox.margin><Insets top="10.0" /></VBox.margin>
+   </Button>
+</VBox>

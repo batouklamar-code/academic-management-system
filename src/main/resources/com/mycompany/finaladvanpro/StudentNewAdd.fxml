@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="18.0" style="-fx-background-color: #2c3e50;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.finaladvanpro.NewStudent">
+   <Label fx:id="AddStudent" text="Add New Student" textFill="WHITE"><font><Font size="26.0" /></font></Label>
+   <GridPane alignment="CENTER" hgap="12.0" vgap="18.0">
+      <Label fx:id="NewStName" text="Enter Student name:" textFill="#d0d7de" />
+      <TextField fx:id="StNewName" promptText="Enter Name" GridPane.columnIndex="1" />
+      <Label fx:id="NewStID" text="Enter Student ID:" textFill="#d0d7de" GridPane.rowIndex="1" />
+      <TextField fx:id="StNewID" promptText="Enter ID" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+   </GridPane>
+   <Button fx:id="AddNS" onAction="#handleAddStudent" prefWidth="120.0" text="Add Student" />
+   <Button fx:id="GoHome" onAction="#switchToSecondary" prefWidth="120.0" text="Home Screen" />
+</VBox>
